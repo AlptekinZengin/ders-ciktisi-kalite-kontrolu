@@ -286,7 +286,3 @@ Waheed, A., Goyal, M., Mittal, N., Gupta, D., Khanna, A., & Sharma, M. (2021). *
 Yolcu, H. H. (2019). Malzeme bilimi ve nano mühendislik programının öğrenme çıktılarının analizi. *Yükseköğretim ve Bilim Dergisi, 9*(3), 581–586. https://doi.org/10.5961/jhes.2019.356
 
 Zaki, N., Turaev, S., Shuaib, K., Krishnan, A., & Mohamed, E. (2023). Automating the mapping of course learning outcomes to program learning outcomes using natural language processing for accurate educational program evaluation. *Education and Information Technologies, 28*(12), 16723–16742. https://doi.org/10.1007/s10639-023-11877-4
-
-## Ek: Yapay zekâ kullanımı beyanı
-
-Bu çalışmada yapay zekâ araçlarını (Anthropic Claude) şu işlerde kullandım: veri toplama programının yazılması, literatür kaynaklarının aranması ve künyelerinin doğrulanması, 300 cümlenin ilk etiket tahmini, analiz grafiklerinin hazırlanması ve metnin düzenlenmesi. Etiket rehberindeki tartışmalı kararları ve 300 etiketin son kontrolünü kendim yaptım. Kaynakçadaki her kaynağın sayfası açılarak doğrulandı; tam metnine erişilemeyenlerde metin içinde özetten alındığı belirtildi.

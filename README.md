@@ -133,7 +133,3 @@ Betikler, depo kökünden `py -3 final/<betik>.py` biçiminde çalıştırılaca
 ## Veri kaynağı
 
 Veri, Karabük Üniversitesi Bilgi Paketi'nin (herkese açık Bologna sayfaları) ders sayfalarından Kasım 2026'da toplandı. İstekler arasında 2-3 saniye beklendi. Verinin hakları üniversiteye aittir; burada yalnız ders projesi amacıyla bulunur.
-
-## Yapay zekâ kullanımı
-
-Kod ve metinlerin hazırlanmasında yapay zekâ araçları kullanıldı: Anthropic Claude; karşılaştırmada ayrıca OpenAI GPT. Kararlar ve etiket onayı proje sahibine aittir.
